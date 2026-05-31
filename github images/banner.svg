@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b14"/>
+      <stop offset="50%" stop-color="#0a192f"/>
+      <stop offset="100%" stop-color="#0d1b2a"/>
+    </linearGradient>
+
+    <!-- LinkedIn Blue Gradient -->
+    <linearGradient id="linkedinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0077b5"/>
+      <stop offset="100%" stop-color="#00a0dc"/>
+    </linearGradient>
+
+    <!-- Accent Magic Gradient -->
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0077b5">
+        <animate attributeName="stop-color" values="#0077b5;#8f7fff;#00f2fe;#0077b5" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#00f2fe">
+        <animate attributeName="stop-color" values="#00f2fe;#0077b5;#8f7fff;#00f2fe" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <!-- Text Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    
+    <filter id="subtleGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    /* CSS Styles and Animations */
+    .bg {
+      fill: url(#bgGrad);
+    }
+    
+    .title-text {
+      font-family: 'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-weight: 800;
+      font-size: 42px;
+      fill: url(#accentGrad);
+      filter: url(#glow);
+    }
+    
+    .subtitle-text {
+      font-family: 'Inter', -apple-system, sans-serif;
+      font-weight: 500;
+      font-size: 16px;
+      fill: #a0aec0;
+      letter-spacing: 2px;
+    }
+    
+    .badge-text {
+      font-family: 'Inter', -apple-system, sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      fill: #ffffff;
+    }
+
+    /* Keyframe Animations */
+    @keyframes float {
+      0% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(3deg); }
+      100% { transform: translateY(0px) rotate(0deg); }
+    }
+    
+    @keyframes float-reverse {
+      0% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(12px) rotate(-4deg); }
+      100% { transform: translateY(0px) rotate(0deg); }
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.7; }
+    }
+
+    @keyframes particle-swim {
+      0% { transform: translate(0, 0); opacity: 0.1; }
+      50% { transform: translate(40px, -30px); opacity: 0.4; }
+      100% { transform: translate(80px, 0); opacity: 0.1; }
+    }
+    
+    @keyframes dash {
+      to {
+        stroke-dashoffset: -40;
+      }
+    }
+
+    .floating-card-1 {
+      animation: float 6s ease-in-out infinite;
+      transform-origin: center;
+    }
+
+    .floating-card-2 {
+      animation: float-reverse 7s ease-in-out infinite;
+      transform-origin: center;
+    }
+
+    .glow-circle {
+      animation: pulse-glow 4s ease-in-out infinite;
+    }
+
+    .particle {
+      animation: particle-swim 8s infinite ease-in-out;
+    }
+    
+    .con-line {
+      stroke-dasharray: 8, 4;
+      animation: dash 2s linear infinite;
+    }
+  </style>
+
+  <!-- Background -->
+  <rect width="800" height="300" class="bg" rx="15" />
+
+  <!-- Decorative Glowing Orbs -->
+  <circle cx="100" cy="80" r="120" fill="#0077b5" opacity="0.15" filter="url(#glow)" class="glow-circle" style="animation-delay: 0s;" />
+  <circle cx="700" cy="220" r="100" fill="#8f7fff" opacity="0.1" filter="url(#glow)" class="glow-circle" style="animation-delay: 2s;" />
+  
+  <!-- Grid Pattern Overlay for Techy feel -->
+  <g opacity="0.05">
+    <path d="M 0,30 L 800,30 M 0,60 L 800,60 M 0,90 L 800,90 M 0,120 L 800,120 M 0,150 L 800,150 M 0,180 L 800,180 M 0,210 L 800,210 M 0,240 L 800,240 M 0,270 L 800,270" stroke="#ffffff" stroke-width="1" />
+    <path d="M 50,0 L 50,300 M 100,0 L 100,300 M 150,0 L 150,300 M 200,0 L 200,300 M 250,0 L 250,300 M 300,0 L 300,300 M 350,0 L 350,300 M 400,0 L 400,300 M 450,0 L 450,300 M 500,0 L 500,300 M 550,0 L 550,300 M 600,0 L 600,300 M 650,0 L 650,300 M 700,0 L 700,300 M 750,0 L 750,300" stroke="#ffffff" stroke-width="1" />
+  </g>
+
+  <!-- Network Connection Lines (AI Visual) -->
+  <g opacity="0.25">
+    <path d="M 120,200 L 220,150" stroke="#00f2fe" stroke-width="1.5" class="con-line" />
+    <path d="M 220,150 L 300,220" stroke="#8f7fff" stroke-width="1.5" class="con-line" />
+    <path d="M 580,80 L 680,140" stroke="#0077b5" stroke-width="1.5" class="con-line" />
+  </g>
+
+  <!-- Floating Particles -->
+  <circle cx="150" cy="120" r="4" fill="#00f2fe" opacity="0.3" class="particle" style="animation-delay: 0s;" />
+  <circle cx="280" cy="70" r="3" fill="#8f7fff" opacity="0.2" class="particle" style="animation-delay: 2s; animation-duration: 10s;" />
+  <circle cx="620" cy="240" r="5" fill="#0077b5" opacity="0.4" class="particle" style="animation-delay: 4s; animation-duration: 6s;" />
+
+  <!-- Left Side: Dynamic Floating Card (LinkedIn Logo Theme) -->
+  <g class="floating-card-1" style="transform: translate(60px, 80px);">
+    <!-- Card Base Glassmorphic -->
+    <rect x="0" y="0" width="80" height="80" rx="16" fill="#0c1e35" stroke="#1e3a60" stroke-width="2" opacity="0.9" filter="url(#subtleGlow)"/>
+    <!-- LinkedIn "in" Logo -->
+    <path d="M25 45 h8 v20 h-8 z M29 25 a5.5 5.5 0 1 1 0 11 a5.5 5.5 0 0 1 0 -11 z M39 45 h8 v3.5 c2-3 5-4.5 8.5-4.5 c8.5 0 10.5 5.5 10.5 12.5 v14.5 h-8 v-13 c0-3.5-1.5-5.5-4.5-5.5 c-3.5 0-5.5 2-5.5 5.5 v13 h-8 z" fill="url(#linkedinGrad)"/>
+  </g>
+
+  <!-- Right Side: Dynamic Floating Card (AI / Sparkle Theme) -->
+  <g class="floating-card-2" style="transform: translate(640px, 120px);">
+    <!-- Card Base Glassmorphic -->
+    <rect x="0" y="0" width="85" height="85" rx="16" fill="#141129" stroke="#322359" stroke-width="2" opacity="0.9" filter="url(#subtleGlow)"/>
+    <!-- AI Sparkles -->
+    <path d="M42 22 L45 32 L55 35 L45 38 L42 48 L39 38 L29 35 L39 32 Z" fill="#8f7fff" />
+    <path d="M58 48 L60 53 L65 55 L60 57 L58 62 L56 57 L51 55 L56 53 Z" fill="#00f2fe" />
+    <path d="M26 50 L27.5 54 L32 55.5 L27.5 57 L26 61.5 L24.5 57 L20 55.5 L24.5 54 Z" fill="#0077b5" />
+  </g>
+
+  <!-- Center Content: Text and Badges -->
+  <g transform="translate(400, 140)" text-anchor="middle">
+    <!-- Title -->
+    <text y="-20" class="title-text">TALENTMAGNET-AI</text>
+    
+    <!-- Subtitle -->
+    <text y="20" class="subtitle-text">LINKEDIN PROFILE OPTIMIZER &amp; POST CREATOR</text>
+    
+    <!-- Tech Badges -->
+    <g transform="translate(0, 55)">
+      <!-- Python Badge -->
+      <g transform="translate(-130, 0)">
+        <rect x="-50" y="-12" width="100" height="24" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+        <circle cx="-35" cy="0" r="5" fill="#3776AB"/>
+        <text x="-22" y="4" class="badge-text" text-anchor="start">Python</text>
+      </g>
+      
+      <!-- Gemini AI Badge -->
+      <g transform="translate(0, 0)">
+        <rect x="-65" y="-12" width="130" height="24" rx="12" fill="#1e293b" stroke="#8f7fff" stroke-width="1.5"/>
+        <circle cx="-48" cy="0" r="5" fill="#8f7fff">
+          <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite"/>
+        </circle>
+        <text x="-35" y="4" class="badge-text" text-anchor="start">Google Gemini</text>
+      </g>
+
+      <!-- Streamlit Badge -->
+      <g transform="translate(130, 0)">
+        <rect x="-55" y="-12" width="110" height="24" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+        <circle cx="-40" cy="0" r="5" fill="#FF4B4B"/>
+        <text x="-28" y="4" class="badge-text" text-anchor="start">Streamlit</text>
+      </g>
+    </g>
+  </g>
+</svg>

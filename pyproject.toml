@@ -1,0 +1,12 @@
+[project]
+name = "linkedin-post-creation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic-ai>=1.104.0",
+    "pydantic-ai-slim[google]>=1.104.0",
+    "pypdf[crypto]>=6.12.2",
+    "streamlit>=1.58.0",
+]

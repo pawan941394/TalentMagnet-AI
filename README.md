@@ -125,7 +125,7 @@ Generate professional, copy-pasteable posts designed with formatting optimizatio
 
 ```bash
 # 1. Clone the project repository
-git clone https://github.com/yourusername/TalentMagnet-AI.git
+git clone https://github.com/pawan941394/TalentMagnet-AI.git
 cd TalentMagnet-AI
 
 # 2. Set up virtual environment
